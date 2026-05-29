@@ -1,0 +1,148 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "A:\\FACULTAD\\CURSANDO\\DESAROLLO DE SOFTWARE\\PRACTICANDO4\\CitySimulator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2AC4C205-2B8F-4285-B1DB-D42EEBF2839B}|CitySimulator\\CitySimulator.csproj|a:\\facultad\\cursando\\desarollo de software\\practicando4\\citysimulator\\citysimulator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AC4C205-2B8F-4285-B1DB-D42EEBF2839B}|CitySimulator\\CitySimulator.csproj|solutionrelative:citysimulator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AC4C205-2B8F-4285-B1DB-D42EEBF2839B}|CitySimulator\\CitySimulator.csproj|a:\\facultad\\cursando\\desarollo de software\\practicando4\\citysimulator\\citysimulator\\domain\\hospital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AC4C205-2B8F-4285-B1DB-D42EEBF2839B}|CitySimulator\\CitySimulator.csproj|solutionrelative:citysimulator\\domain\\hospital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AC4C205-2B8F-4285-B1DB-D42EEBF2839B}|CitySimulator\\CitySimulator.csproj|a:\\facultad\\cursando\\desarollo de software\\practicando4\\citysimulator\\citysimulator\\domain\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AC4C205-2B8F-4285-B1DB-D42EEBF2839B}|CitySimulator\\CitySimulator.csproj|solutionrelative:citysimulator\\domain\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AC4C205-2B8F-4285-B1DB-D42EEBF2839B}|CitySimulator\\CitySimulator.csproj|a:\\facultad\\cursando\\desarollo de software\\practicando4\\citysimulator\\citysimulator\\domain\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AC4C205-2B8F-4285-B1DB-D42EEBF2839B}|CitySimulator\\CitySimulator.csproj|solutionrelative:citysimulator\\domain\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AC4C205-2B8F-4285-B1DB-D42EEBF2839B}|CitySimulator\\CitySimulator.csproj|a:\\facultad\\cursando\\desarollo de software\\practicando4\\citysimulator\\citysimulator\\domain\\factory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AC4C205-2B8F-4285-B1DB-D42EEBF2839B}|CitySimulator\\CitySimulator.csproj|solutionrelative:citysimulator\\domain\\factory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AC4C205-2B8F-4285-B1DB-D42EEBF2839B}|CitySimulator\\CitySimulator.csproj|a:\\facultad\\cursando\\desarollo de software\\practicando4\\citysimulator\\citysimulator\\domain\\house.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AC4C205-2B8F-4285-B1DB-D42EEBF2839B}|CitySimulator\\CitySimulator.csproj|solutionrelative:citysimulator\\domain\\house.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AC4C205-2B8F-4285-B1DB-D42EEBF2839B}|CitySimulator\\CitySimulator.csproj|a:\\facultad\\cursando\\desarollo de software\\practicando4\\citysimulator\\citysimulator\\domain\\building.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AC4C205-2B8F-4285-B1DB-D42EEBF2839B}|CitySimulator\\CitySimulator.csproj|solutionrelative:citysimulator\\domain\\building.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "City.cs",
+              "DocumentMoniker": "A:\\FACULTAD\\CURSANDO\\DESAROLLO DE SOFTWARE\\PRACTICANDO4\\CitySimulator\\CitySimulator\\Domain\\City.cs",
+              "RelativeDocumentMoniker": "CitySimulator\\Domain\\City.cs",
+              "ToolTip": "A:\\FACULTAD\\CURSANDO\\DESAROLLO DE SOFTWARE\\PRACTICANDO4\\CitySimulator\\CitySimulator\\Domain\\City.cs",
+              "RelativeToolTip": "CitySimulator\\Domain\\City.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAswCAAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T11:56:07.652Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Building.cs",
+              "DocumentMoniker": "A:\\FACULTAD\\CURSANDO\\DESAROLLO DE SOFTWARE\\PRACTICANDO4\\CitySimulator\\CitySimulator\\Domain\\Building.cs",
+              "RelativeDocumentMoniker": "CitySimulator\\Domain\\Building.cs",
+              "ToolTip": "A:\\FACULTAD\\CURSANDO\\DESAROLLO DE SOFTWARE\\PRACTICANDO4\\CitySimulator\\CitySimulator\\Domain\\Building.cs",
+              "RelativeToolTip": "CitySimulator\\Domain\\Building.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T01:25:04.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Event.cs",
+              "DocumentMoniker": "A:\\FACULTAD\\CURSANDO\\DESAROLLO DE SOFTWARE\\PRACTICANDO4\\CitySimulator\\CitySimulator\\Domain\\Event.cs",
+              "RelativeDocumentMoniker": "CitySimulator\\Domain\\Event.cs",
+              "ToolTip": "A:\\FACULTAD\\CURSANDO\\DESAROLLO DE SOFTWARE\\PRACTICANDO4\\CitySimulator\\CitySimulator\\Domain\\Event.cs",
+              "RelativeToolTip": "CitySimulator\\Domain\\Event.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA5wBwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T00:43:13.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Factory.cs",
+              "DocumentMoniker": "A:\\FACULTAD\\CURSANDO\\DESAROLLO DE SOFTWARE\\PRACTICANDO4\\CitySimulator\\CitySimulator\\Domain\\Factory.cs",
+              "RelativeDocumentMoniker": "CitySimulator\\Domain\\Factory.cs",
+              "ToolTip": "A:\\FACULTAD\\CURSANDO\\DESAROLLO DE SOFTWARE\\PRACTICANDO4\\CitySimulator\\CitySimulator\\Domain\\Factory.cs",
+              "RelativeToolTip": "CitySimulator\\Domain\\Factory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T12:28:44.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Hospital.cs",
+              "DocumentMoniker": "A:\\FACULTAD\\CURSANDO\\DESAROLLO DE SOFTWARE\\PRACTICANDO4\\CitySimulator\\CitySimulator\\Domain\\Hospital.cs",
+              "RelativeDocumentMoniker": "CitySimulator\\Domain\\Hospital.cs",
+              "ToolTip": "A:\\FACULTAD\\CURSANDO\\DESAROLLO DE SOFTWARE\\PRACTICANDO4\\CitySimulator\\CitySimulator\\Domain\\Hospital.cs",
+              "RelativeToolTip": "CitySimulator\\Domain\\Hospital.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T12:28:37.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "House.cs",
+              "DocumentMoniker": "A:\\FACULTAD\\CURSANDO\\DESAROLLO DE SOFTWARE\\PRACTICANDO4\\CitySimulator\\CitySimulator\\Domain\\House.cs",
+              "RelativeDocumentMoniker": "CitySimulator\\Domain\\House.cs",
+              "ToolTip": "A:\\FACULTAD\\CURSANDO\\DESAROLLO DE SOFTWARE\\PRACTICANDO4\\CitySimulator\\CitySimulator\\Domain\\House.cs",
+              "RelativeToolTip": "CitySimulator\\Domain\\House.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T12:28:31.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "A:\\FACULTAD\\CURSANDO\\DESAROLLO DE SOFTWARE\\PRACTICANDO4\\CitySimulator\\CitySimulator\\Program.cs",
+              "RelativeDocumentMoniker": "CitySimulator\\Program.cs",
+              "ToolTip": "A:\\FACULTAD\\CURSANDO\\DESAROLLO DE SOFTWARE\\PRACTICANDO4\\CitySimulator\\CitySimulator\\Program.cs",
+              "RelativeToolTip": "CitySimulator\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T11:08:27.38Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

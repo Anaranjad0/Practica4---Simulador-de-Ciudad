@@ -1,0 +1,14 @@
+A:\FACULTAD\CURSANDO\DESAROLLO DE SOFTWARE\PRACTICANDO4\CitySimulator\CitySimulator\obj\Debug\net10.0\CitySimulator.GeneratedMSBuildEditorConfig.editorconfig
+A:\FACULTAD\CURSANDO\DESAROLLO DE SOFTWARE\PRACTICANDO4\CitySimulator\CitySimulator\obj\Debug\net10.0\CitySimulator.AssemblyInfoInputs.cache
+A:\FACULTAD\CURSANDO\DESAROLLO DE SOFTWARE\PRACTICANDO4\CitySimulator\CitySimulator\obj\Debug\net10.0\CitySimulator.AssemblyInfo.cs
+A:\FACULTAD\CURSANDO\DESAROLLO DE SOFTWARE\PRACTICANDO4\CitySimulator\CitySimulator\obj\Debug\net10.0\CitySimulator.csproj.CoreCompileInputs.cache
+A:\FACULTAD\CURSANDO\DESAROLLO DE SOFTWARE\PRACTICANDO4\CitySimulator\CitySimulator\bin\Debug\net10.0\CitySimulator.exe
+A:\FACULTAD\CURSANDO\DESAROLLO DE SOFTWARE\PRACTICANDO4\CitySimulator\CitySimulator\bin\Debug\net10.0\CitySimulator.deps.json
+A:\FACULTAD\CURSANDO\DESAROLLO DE SOFTWARE\PRACTICANDO4\CitySimulator\CitySimulator\bin\Debug\net10.0\CitySimulator.runtimeconfig.json
+A:\FACULTAD\CURSANDO\DESAROLLO DE SOFTWARE\PRACTICANDO4\CitySimulator\CitySimulator\bin\Debug\net10.0\CitySimulator.dll
+A:\FACULTAD\CURSANDO\DESAROLLO DE SOFTWARE\PRACTICANDO4\CitySimulator\CitySimulator\bin\Debug\net10.0\CitySimulator.pdb
+A:\FACULTAD\CURSANDO\DESAROLLO DE SOFTWARE\PRACTICANDO4\CitySimulator\CitySimulator\obj\Debug\net10.0\CitySimulator.dll
+A:\FACULTAD\CURSANDO\DESAROLLO DE SOFTWARE\PRACTICANDO4\CitySimulator\CitySimulator\obj\Debug\net10.0\refint\CitySimulator.dll
+A:\FACULTAD\CURSANDO\DESAROLLO DE SOFTWARE\PRACTICANDO4\CitySimulator\CitySimulator\obj\Debug\net10.0\CitySimulator.pdb
+A:\FACULTAD\CURSANDO\DESAROLLO DE SOFTWARE\PRACTICANDO4\CitySimulator\CitySimulator\obj\Debug\net10.0\CitySimulator.genruntimeconfig.cache
+A:\FACULTAD\CURSANDO\DESAROLLO DE SOFTWARE\PRACTICANDO4\CitySimulator\CitySimulator\obj\Debug\net10.0\ref\CitySimulator.dll
